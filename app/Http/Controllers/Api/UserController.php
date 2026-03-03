@@ -92,7 +92,7 @@ class UserController extends Controller
 
 
     // Optional: delete user
-    public function destroy($id)
+    public function destroy($id, Request $request)
     {
         $authUser = $request->user(); // currently logged-in user
 

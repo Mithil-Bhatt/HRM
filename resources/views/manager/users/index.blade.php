@@ -3,8 +3,10 @@
 @section('content')
 <div class="min-h-screen bg-gray-100 p-6 font-sans">
 
-    <div class="max-w-[1100px] mx-auto">
-
+    <div class="max-w-[1100px] mx-auto" style="
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;">
         {{-- ================= HEADER ================= --}}
         <div class="bg-gray-900 text-white rounded-lg p-6 mb-6 shadow-md">
             <h1 class="text-2xl font-bold mb-1">👥 Employee Management</h1>

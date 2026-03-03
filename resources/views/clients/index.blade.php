@@ -4,13 +4,8 @@
 
 <div class="bg-gray-100 min-h-[calc(100vh-4rem)] ml-64 pt-16 font-sans">
 
-
-
-
-
-
-
-<div class="max-w-6xl mx-auto p-6">
+<div class="max-w-6xl mx-auto p-6" style="    position: relative;
+    right: 50px;">
 
     {{-- Success Message --}}
     @if(session('success'))
